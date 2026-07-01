@@ -1,0 +1,17 @@
+{
+  // Senior Backend technical interview — Codespace launches the existing
+  // docker-compose stack so the exercise container and the mock LLM server
+  // both start with the right service networking (exercise -> http://mock-llm:8080).
+  "name": "Senior BE Technical Interview",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "exercise",
+  "workspaceFolder": "/app",
+  "shutdownAction": "stopCompose",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}
